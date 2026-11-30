@@ -25,3 +25,9 @@ This is my first contribution to an open-source project.
 ## Project Purpose
 
 This project is created to practice open-source collaboration using Git and GitHub.
+
+## Contribution Guidelines
+
+Contributions are welcome!
+
+Please submit your changes through a Pull Request.
